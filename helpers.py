@@ -19,3 +19,9 @@ def get_valid_ingredient_hash():
     """Получает реальный хеш ингредиента из API."""
     response = requests.get(f"{BASE_URL}/ingredients")
     return response.json()["data"][0]["_id"]
+
+def delete_user(token):
+    """Удаляет пользователя по токену."""
+    headers = {"Authorization": token}
+    response = requests.delete(f"{BASE_URL}/auth/user", headers=headers)
+    return response
