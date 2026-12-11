@@ -1,0 +1,5 @@
+DEFAULT_PASSWORD = "password123"
+DEFAULT_NAME = "Test User"
+INVALID_EMAIL = "wrong_email@example.com"
+INVALID_PASSWORD = "wrong_password"
+INVALID_INGREDIENT_HASH = "invalid_hash_1234567890"
